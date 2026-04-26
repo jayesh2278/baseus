@@ -1,0 +1,6 @@
+Scrapy==2.15.0
+pandas==3.0.2
+numpy==1.26.4
+matplotlib==3.10.8
+groq==1.2.0
+python-dotenv==1.2.2
